@@ -15,7 +15,7 @@ def smartsheet_to_dataframe(sheet_id):
 
 APP_NAME = 'Task Tally'
 
-st.set_page_config(page_title=APP_NAME, page_icon='', layout='wide')
+st.set_page_config(page_title=APP_NAME, page_icon='🧮', layout='wide')
 
 st.image(st.secrets['images']["rr_logo"], width=100)
 
